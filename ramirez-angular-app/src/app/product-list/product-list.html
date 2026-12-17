@@ -1,0 +1,30 @@
+<div class="table-container">
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Quantity</th>
+        <th>Category</th>
+        <th>Description</th>
+        <th>Actions</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let item of products; let i = index">
+        <td>{{ item.name }}</td>
+        <td>{{ item.price | number: '1.2-2' }}</td>
+        <td>{{ item.quantity }}</td>
+        <td>{{ item.category }}</td>
+        <td>{{ item.description || '-' }}</td>
+        <td class="action-buttons">
+          <button class="edit-btn" (click)="onEdit(item, i)">Edit</button>
+          <button class="delete-btn" (click)="onDelete(i)">Delete</button>
+        </td>
+      </tr>
+      <tr *ngIf="products.length === 0">
+        <td colspan="6" class="no-data">No products added yet</td>
+      </tr>
+    </tbody>
+  </table>
+</div>

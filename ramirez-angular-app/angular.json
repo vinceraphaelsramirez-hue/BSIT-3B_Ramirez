@@ -3,11 +3,11 @@
   "version": 1,
   "cli": {
     "packageManager": "npm",
-    "analytics": "ec698c9e-36e4-4975-8206-d786a4b98dcc"
+    "analytics": "4c43e717-bbbd-4ff1-9ea7-be33da906d4b"
   },
   "newProjectRoot": "projects",
   "projects": {
-    "raphael-app": {
+    "ramirez-angular-app": {
       "projectType": "application",
       "schematics": {},
       "root": "",
@@ -65,10 +65,10 @@
           "builder": "@angular/build:dev-server",
           "configurations": {
             "production": {
-              "buildTarget": "raphael-app:build:production"
+              "buildTarget": "ramirez-angular-app:build:production"
             },
             "development": {
-              "buildTarget": "raphael-app:build:development"
+              "buildTarget": "ramirez-angular-app:build:development"
             }
           },
           "defaultConfiguration": "development"

@@ -1,0 +1,41 @@
+﻿<div class="profile-wrapper">
+  <header class="profile-header">
+    <div class="header-info">
+      <h1>{{ name }}</h1>
+      <p class="tagline">{{ tagline }}</p>
+      <div class="contact-details">
+        <p>📍 {{ address }}</p>
+        <p>📧 <a [href]="'mailto:' + email">{{ email }}</a></p>
+        <p>📞 {{ phone }}</p>
+      </div>
+    </div>
+    <div class="profile-picture-container">
+      <img [src]="photoUrl" [alt]="name" class="profile-photo" />
+    </div>
+  </header>
+
+  <main class="profile-body">
+    <section class="section">
+      <h2 class="section-title">Personal Information</h2>
+      <div class="info-grid">
+        @for (item of personalInfo; track item.label) {
+          <div class="info-item">
+            <span class="info-label">{{ item.label }}</span>
+            <span class="info-value">{{ item.value }}</span>
+          </div>
+        }
+
+        <div class="divider-row"></div>
+
+        <div class="info-item">
+          <span class="info-label">Father's Name</span>
+          <span class="info-value">{{ fatherName }}</span>
+        </div>
+        <div class="info-item">
+          <span class="info-label">Mother's Name</span>
+          <span class="info-value">{{ motherName }}</span>
+        </div>
+      </div>
+    </section>
+  </main>
+</div>

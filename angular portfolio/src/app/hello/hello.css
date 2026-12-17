@@ -1,0 +1,16 @@
+.hello-card {
+  margin-top: 1.5rem;
+  padding: 1rem 1.25rem;
+  border: 1px solid #d7d7e0;
+  border-radius: 12px;
+  background: #fafafe;
+}
+
+.hello-card h2 {
+  margin: 0 0 0.5rem;
+  font-size: 1.25rem;
+}
+
+.hello-card p {
+  margin: 0;
+}

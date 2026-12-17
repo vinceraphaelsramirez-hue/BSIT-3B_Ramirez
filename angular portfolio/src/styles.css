@@ -1,0 +1,23 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --primary: #0d47a1;
+  --secondary: #1565c0;
+  --accent: #e3f2fd;
+  --dark: #263238;
+  --light: #f5f7fa;
+  --muted: #607d8b;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, 'Times New Roman', Times, serif;
+  background: linear-gradient(135deg, #f0f4f8 0%, #d9e2ec 100%);
+  min-height: 100vh;
+  padding: 40px 20px;
+  color: var(--dark);
+  line-height: 1.7;
+}

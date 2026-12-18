@@ -1,0 +1,27 @@
+﻿<div class="container">
+  <div class="header-bar">
+    <h1>Educational Background</h1>
+    <p>Bachelor of Science in Information Technology Student</p>
+  </div>
+
+  <div class="content">
+    <table>
+      @for (item of education; track item.level) {
+        <tr>
+          <td class="level">{{ item.level }}</td>
+          <td class="details">
+            <div class="school-name">{{ item.school }}</div>
+            @if (item.program) {
+              <div class="program">{{ item.program }}</div>
+            }
+            <div class="address">{{ item.address }}</div>
+            @if (item.badge) {
+              <span class="tertiary-badge">{{ item.badge }}</span>
+            }
+          </td>
+          <td class="year">{{ item.year }}</td>
+        </tr>
+      }
+    </table>
+  </div>
+</div>

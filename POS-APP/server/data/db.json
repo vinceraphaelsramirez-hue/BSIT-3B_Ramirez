@@ -1,0 +1,55 @@
+{
+  "users": [
+    {
+      "id": "u_admin",
+      "name": "Admin User",
+      "username": "admin",
+      "passwordHash": "$2b$10$NC05OAO5R73lzZ4sDPiNCeJOOToAo9S/7j.Q0VbpypP6xmWcfA1aq",
+      "role": "admin",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "u_cashier",
+      "name": "Cashier User",
+      "username": "cashier",
+      "passwordHash": "$2b$10$51TtzNKOtg1VdXVEtm3Ajer3VDXnb70gb9Dr4wHN6lp/esXaqemwC",
+      "role": "cashier",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "products": [
+    {
+      "id": "p_1",
+      "name": "Coffee",
+      "sku": "COF-001",
+      "price": 120,
+      "stock": 50,
+      "category": "Beverage",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p_2",
+      "name": "Sandwich",
+      "sku": "SND-001",
+      "price": 150,
+      "stock": 30,
+      "category": "Food",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    },
+    {
+      "id": "p_3",
+      "name": "Bottled Water",
+      "sku": "WTR-001",
+      "price": 25,
+      "stock": 100,
+      "category": "Beverage",
+      "active": true,
+      "createdAt": "2026-01-01T00:00:00.000Z"
+    }
+  ],
+  "sales": []
+}
